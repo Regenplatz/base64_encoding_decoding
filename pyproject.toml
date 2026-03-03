@@ -1,0 +1,10 @@
+[project]
+name = "base64-encoding-decoding"
+version = "0.1.0"
+description = "Encode and Decode Data - Base64. Include compression."
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=3.0.1",
+    "ruff>=0.15.4",
+]
